@@ -1,0 +1,13 @@
+name: totalvi-repro
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - scvi-tools==1.4.2   # version of the authors' tutorial this script follows
+      - scanpy
+      - scikit-misc         # required by flavor="seurat_v3" HVG selection
+      - matplotlib
+      - pandas
+      - scipy
