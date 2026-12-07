@@ -1,0 +1,22 @@
+{
+  "n_cells_total": 10849,
+  "n_cells_PBMC5k_heldout": 3994,
+  "n_genes": 4000,
+  "n_proteins": 14,
+  "mean_rmse_log1p": 2.652847507814672,
+  "median_rmse_log1p": 2.4123794701414445,
+  "mean_pearson_log1p": 0.7365236031860709,
+  "median_pearson_log1p": 0.794189115614684,
+  "mean_bias_log1p": 2.5327277321443646,
+  "mean_rmse_centered_log1p": 0.7687109919223236,
+  "mean_bias_log1p_10k_insample": 1.1700432339089828,
+  "mean_rmse_log1p_10k_insample": 1.2888814474319417,
+  "seed": 0,
+  "epochs_run": 333,
+  "max_epochs_arg": null,
+  "runtime_min": 11.11,
+  "scvi_tools": "1.4.2",
+  "torch": "2.15.0+cu132",
+  "python": "3.12.16",
+  "gpu": "none (CPU)"
+}
